@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Node
+node_modules/
+__pycache__/
+*.pyc
+
+# 课程原始逐字稿：不随公开仓库分发（见 README「关于 kb/corpus.jsonl」）
+kb/corpus.jsonl
+
+# Local build & scratch
+build-out/
+audio/
+.plugin-manager/
